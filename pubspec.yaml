@@ -1,0 +1,30 @@
+name: thai_profanity_filter
+description: >-
+  Thai-aware profanity filter: detect, censor, and score Thai bad words with
+  evasion handling (spacing, repeats, zero-width) and a false-positive
+  allow-list, dependency-free pure Dart.
+version: 0.1.0
+repository: https://github.com/ultramcu/thai_profanity_filter
+homepage: https://github.com/ultramcu/thai_profanity_filter
+issue_tracker: https://github.com/ultramcu/thai_profanity_filter/issues
+topics:
+  - thai
+  - profanity
+  - moderation
+  - text-filter
+  - i18n
+
+platforms:
+  android:
+  ios:
+  linux:
+  macos:
+  web:
+  windows:
+
+environment:
+  sdk: ">=3.1.0 <4.0.0"
+
+dev_dependencies:
+  lints: ^4.0.0
+  test: ^1.24.0
